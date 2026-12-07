@@ -1,5 +1,5 @@
 =======================================================================================================================================
- Report Date:   2026-11-18
+ Report Date:   2026-12-07
  Report Branch: AddonSoftware 26.10
  Last Release:  AddonSoftware 26.03
 =======================================================================================================================================
@@ -45,4 +45,15 @@ Modified: data/cdf/poe_reqhdr.cdf
 Modified: data/sync/adm_mnu_item~[01007514PO].xml
 Modified: data/sync/adm_mnu_trans~[01007514PO].xml
 Modified: data/sync/adm_rolealias~[all].xml
+=======================================================================================================================================
+
+Revision: 8c24c8cc0e32e5ff74b3962e5610540918932244
+Author: Bill Halsted <bhalsted@basis.cloud>
+Date: 12/7/2026 10:53:42 AM
+Message:
+Bug 11362: Adjusted test of the APT_INVOICEDET (apt-11) key to limit
+records to the correct invoice (AP_INV_NO size had been increased from
+10 to 20).
+----
+Modified: ap/src/apu_chkregister.aon
 =======================================================================================================================================
