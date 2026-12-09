@@ -21,11 +21,11 @@
 			<ASC_LICENSE_ID id="ddm_tables.sfe_womatisd">224167E0BD2C8848576DC4411D1F9004</ASC_LICENSE_ID>
 			<DD_EXPORT_DATA id="ddm_tables.sfe_womatisd">Y</DD_EXPORT_DATA>
 			<DD_CREATE_DATE id="ddm_tables.sfe_womatisd">20060119</DD_CREATE_DATE>
-			<DD_LSTREV_DATE id="ddm_tables.sfe_womatisd">20260320</DD_LSTREV_DATE>
-			<DD_LSTSYNC_DATE id="ddm_tables.sfe_womatisd">20260317</DD_LSTSYNC_DATE>
-			<DD_LSTSYNC_TIME id="ddm_tables.sfe_womatisd">152520</DD_LSTSYNC_TIME>
+			<DD_LSTREV_DATE id="ddm_tables.sfe_womatisd">20261209</DD_LSTREV_DATE>
+			<DD_LSTSYNC_DATE id="ddm_tables.sfe_womatisd">20261209</DD_LSTSYNC_DATE>
+			<DD_LSTSYNC_TIME id="ddm_tables.sfe_womatisd">093432</DD_LSTSYNC_TIME>
 			<DD_ATTR_ATAB id="ddm_tables.sfe_womatisd"></DD_ATTR_ATAB>
-			<DD_ATTR_CPGM id="ddm_tables.sfe_womatisd">/Users/rgonzales/DEV_ADD/aon/;</DD_ATTR_CPGM>
+			<DD_ATTR_CPGM id="ddm_tables.sfe_womatisd">C:/dev_projects/aon_v2700/aon/;</DD_ATTR_CPGM>
 			<DD_ATTR_DKNM id="ddm_tables.sfe_womatisd">AO_DISP_SEQ</DD_ATTR_DKNM>
 			<DD_ATTR_FIMG id="ddm_tables.sfe_womatisd"></DD_ATTR_FIMG>
 			<DD_ATTR_FTYP id="ddm_tables.sfe_womatisd">G</DD_ATTR_FTYP>
@@ -158,7 +158,7 @@
 		<RECORD id="ddm_table_tpls.sfe_womatisd">
 			<DD_TABLE_ALIAS id="ddm_table_tpls.sfe_womatisd">SFE_WOMATISD    </DD_TABLE_ALIAS>
 			<DD_FILE_NAME id="ddm_table_tpls.sfe_womatisd">sfe-25</DD_FILE_NAME>
-			<DD_TABLE_TPL id="ddm_table_tpls.sfe_womatisd">firm_id:c(2),wo_location:c(2),wo_no:c(7),material_seq:c(3),internal_seq_no:c(12),unit_measure:c(6),womatdtl_seq_ref:c(12),warehouse_id:c(2),item_id:c(20),require_date:c(8),qty_ordered:n(7*),tot_qty_iss:n(7*),unit_cost:n(7*),qty_issued:n(7*),issue_cost:n(7*),batch_no:c(7*)</DD_TABLE_TPL>
+			<DD_TABLE_TPL id="ddm_table_tpls.sfe_womatisd">firm_id:c(2),wo_location:c(2),wo_no:c(7),material_seq:c(4),internal_seq_no:c(12),unit_measure:c(6),womatdtl_seq_ref:c(12),warehouse_id:c(2),item_id:c(20),require_date:c(8),qty_ordered:n(7*),tot_qty_iss:n(7*),unit_cost:n(7*),qty_issued:n(7*),issue_cost:n(7*),batch_no:c(7*)</DD_TABLE_TPL>
 		</RECORD>
 	</ALIAS>
 	<ALIAS id="ddm_table_ref">
@@ -935,7 +935,7 @@
 			<DD_LSTREV_DATE id="ddm_table_cols.sfe_womatisd009">20060119</DD_LSTREV_DATE>
 			<DD_ATTR_ABLC id="ddm_table_cols.sfe_womatisd009"></DD_ATTR_ABLC>
 			<DD_ATTR_ABLV id="ddm_table_cols.sfe_womatisd009"></DD_ATTR_ABLV>
-			<DD_ATTR_CPGM id="ddm_table_cols.sfe_womatisd009">/Users/rgonzales/DEV_ADD/aon/;</DD_ATTR_CPGM>
+			<DD_ATTR_CPGM id="ddm_table_cols.sfe_womatisd009">C:/dev_projects/aon_v2700/aon/;</DD_ATTR_CPGM>
 			<DD_ATTR_COLW id="ddm_table_cols.sfe_womatisd009"></DD_ATTR_COLW>
 			<DD_ATTR_CTLX id="ddm_table_cols.sfe_womatisd009"></DD_ATTR_CTLX>
 			<DD_ATTR_CTLY id="ddm_table_cols.sfe_womatisd009"></DD_ATTR_CTLY>
@@ -1190,7 +1190,7 @@
 			<DD_LSTREV_DATE id="ddm_table_cols.sfe_womatisd014">20060119</DD_LSTREV_DATE>
 			<DD_ATTR_ABLC id="ddm_table_cols.sfe_womatisd014"></DD_ATTR_ABLC>
 			<DD_ATTR_ABLV id="ddm_table_cols.sfe_womatisd014"></DD_ATTR_ABLV>
-			<DD_ATTR_CPGM id="ddm_table_cols.sfe_womatisd014">/Users/rgonzales/DEV_ADD/aon/;</DD_ATTR_CPGM>
+			<DD_ATTR_CPGM id="ddm_table_cols.sfe_womatisd014">C:/dev_projects/aon_v2700/aon/;</DD_ATTR_CPGM>
 			<DD_ATTR_COLW id="ddm_table_cols.sfe_womatisd014"></DD_ATTR_COLW>
 			<DD_ATTR_CTLX id="ddm_table_cols.sfe_womatisd014"></DD_ATTR_CTLX>
 			<DD_ATTR_CTLY id="ddm_table_cols.sfe_womatisd014"></DD_ATTR_CTLY>
@@ -1733,14 +1733,14 @@
 			<DD_DATA_NAME id="ddm_elements.material_seq">MATERIAL_SEQ    </DD_DATA_NAME>
 			<DD_DESCRIPTION id="ddm_elements.material_seq">Materials Sequence Number</DD_DESCRIPTION>
 			<DD_DATA_TYPE id="ddm_elements.material_seq">C</DD_DATA_TYPE>
-			<DD_DATA_LENGTH id="ddm_elements.material_seq">3</DD_DATA_LENGTH>
+			<DD_DATA_LENGTH id="ddm_elements.material_seq">4</DD_DATA_LENGTH>
 			<DD_MASK_TYPE id="ddm_elements.material_seq"></DD_MASK_TYPE>
 			<DD_SYSTEM_REC id="ddm_elements.material_seq"></DD_SYSTEM_REC>
 			<ASC_COMP_ID id="ddm_elements.material_seq">01007514</ASC_COMP_ID>
 			<ASC_PROD_ID id="ddm_elements.material_seq">AD </ASC_PROD_ID>
 			<LOCALIZATION_EX id="ddm_elements.material_seq"></LOCALIZATION_EX>
 			<DD_CREATE_DATE id="ddm_elements.material_seq">20060119</DD_CREATE_DATE>
-			<DD_LSTREV_DATE id="ddm_elements.material_seq">20110714</DD_LSTREV_DATE>
+			<DD_LSTREV_DATE id="ddm_elements.material_seq">20261209</DD_LSTREV_DATE>
 			<DD_AUTO_COMP id="ddm_elements.material_seq"></DD_AUTO_COMP>
 			<DD_ATTR_BLNK id="ddm_elements.material_seq"></DD_ATTR_BLNK>
 			<DD_ATTR_CDAT id="ddm_elements.material_seq"></DD_ATTR_CDAT>
@@ -1765,8 +1765,8 @@
 			<DD_ATTR_MAXV id="ddm_elements.material_seq"></DD_ATTR_MAXV>
 			<DD_ATTR_MINL id="ddm_elements.material_seq"></DD_ATTR_MINL>
 			<DD_ATTR_MINV id="ddm_elements.material_seq"></DD_ATTR_MINV>
-			<DD_ATTR_MSKI id="ddm_elements.material_seq">000</DD_ATTR_MSKI>
-			<DD_ATTR_MSKO id="ddm_elements.material_seq">000</DD_ATTR_MSKO>
+			<DD_ATTR_MSKI id="ddm_elements.material_seq">0000</DD_ATTR_MSKI>
+			<DD_ATTR_MSKO id="ddm_elements.material_seq">0000</DD_ATTR_MSKO>
 			<DD_ATTR_PADC id="ddm_elements.material_seq">30</DD_ATTR_PADC>
 			<DD_ATTR_PADJ id="ddm_elements.material_seq">R</DD_ATTR_PADJ>
 			<DD_ATTR_PREC id="ddm_elements.material_seq">0</DD_ATTR_PREC>
@@ -1775,7 +1775,7 @@
 			<DD_ATTR_SDLG id="ddm_elements.material_seq"></DD_ATTR_SDLG>
 			<DD_ATTR_SLEV id="ddm_elements.material_seq"></DD_ATTR_SLEV>
 			<DD_ATTR_STYP id="ddm_elements.material_seq">S</DD_ATTR_STYP>
-			<DD_ATTR_STEP id="ddm_elements.material_seq"></DD_ATTR_STEP>
+			<DD_ATTR_STEP id="ddm_elements.material_seq">0</DD_ATTR_STEP>
 			<DD_ATTR_FLPT id="ddm_elements.material_seq"></DD_ATTR_FLPT>
 			<DD_ATTR_OEMD id="ddm_elements.material_seq"></DD_ATTR_OEMD>
 			<DD_ATTR_Y2KW id="ddm_elements.material_seq"></DD_ATTR_Y2KW>
