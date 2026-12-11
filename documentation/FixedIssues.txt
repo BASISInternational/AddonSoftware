@@ -1,5 +1,5 @@
 =======================================================================================================================================
- Report Date:   2026-12-07
+ Report Date:   2026-12-11
  Report Branch: AddonSoftware 26.10
  Last Release:  AddonSoftware 26.03
 =======================================================================================================================================
@@ -56,4 +56,17 @@ records to the correct invoice (AP_INV_NO size had been increased from
 10 to 20).
 ----
 Modified: ap/src/apu_chkregister.aon
+=======================================================================================================================================
+
+Revision: dbcf96d0a3ed05c39a8cfcd1cfcf4b92527304f4
+Author: Ricky <rgonzales@basis.cloud>
+Date: 12/11/2026 10:24:53 AM
+Message:
+Bug 11365: Added the javax JAXB and activation jars that the
+Authorize.net SDK needs on BBj 25.00 and later.
+----
+Added: lib/jars/activation-1.1.1.jar
+Added: lib/jars/jaxb-api-2.3.1.jar
+Added: lib/jars/jaxb-core-2.3.0.jar
+Added: lib/jars/jaxb-impl-2.3.0.jar
 =======================================================================================================================================
